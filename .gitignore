@@ -1,0 +1,20 @@
+
+# Datasets and medical images
+data/raw/
+data/processed/
+*.dcm
+*.dicom
+*.jpg
+*.jpeg
+*.png
+
+# Python and notebook temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+*.tcia
