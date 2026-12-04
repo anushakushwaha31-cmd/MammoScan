@@ -18,3 +18,13 @@ __pycache__/
 venv/
 .env
 *.tcia
+
+# MammoScan v2 private files
+mammoscan_v2/.env
+mammoscan_v2/instance/
+mammoscan_v2/CBIS-DDSM-KAGGLE/
+mammoscan_v2/__pycache__/
+mammoscan_v2/.pytest_cache/
+mammoscan_v2/.venv/
+mammoscan_v2/venv/
+mammoscan_v2/**/*.pyc
