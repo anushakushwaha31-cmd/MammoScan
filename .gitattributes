@@ -1,0 +1,2 @@
+outputs/checkpoints/*.pt filter=lfs diff=lfs merge=lfs -text
+outputs/improvement/*.pt filter=lfs diff=lfs merge=lfs -text
